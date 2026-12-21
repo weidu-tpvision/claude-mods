@@ -5,18 +5,10 @@
 // model's long-context threshold. Cache writes are the 5-minute TTL's.
 import type { Row } from './pricing'
 
-export const PUBLISHED = '2026-11-23T09:58:41Z'
+export const PUBLISHED = '2026-12-18T21:30:14Z'
 
 // Longest family first, so `opus-5-5` wins over `opus-5`.
 export const ROWS: Row[] = [
-  {
-    family: '3-5-sonnet',
-    regional: { input: 3, output: 15, cacheRead: 0.3, cacheWrite: 3.75 },
-  },
-  {
-    family: '3-7-sonnet',
-    regional: { input: 3, output: 15, cacheRead: 0.3, cacheWrite: 3.75 },
-  },
   {
     family: 'mythos-5-1',
     global: { input: 10, output: 50, cacheRead: 0.25, cacheWrite: 12.5 },
@@ -41,10 +33,6 @@ export const ROWS: Row[] = [
     family: 'sonnet-5-5',
     global: { input: 2, output: 10, cacheRead: 0.1, cacheWrite: 2.5 },
     regional: { input: 2.2, output: 11, cacheRead: 0.11, cacheWrite: 2.75 },
-  },
-  {
-    family: '3-5-haiku',
-    regional: { input: 0.8, output: 4, cacheRead: 0.08, cacheWrite: 1 },
   },
   {
     family: 'fable-5-1',
@@ -102,11 +90,6 @@ export const ROWS: Row[] = [
     regional: { input: 4.4, output: 22, cacheRead: 0.22, cacheWrite: 5.5 },
   },
   {
-    family: 'sonnet-4',
-    global: { input: 3, output: 15, cacheRead: 0.3, cacheWrite: 3.75 },
-    regional: { input: 3, output: 15, cacheRead: 0.3, cacheWrite: 3.75 },
-  },
-  {
     family: 'sonnet-5',
     global: { input: 2, output: 10, cacheRead: 0.2, cacheWrite: 2.5 },
     regional: { input: 2.2, output: 11, cacheRead: 0.22, cacheWrite: 2.75 },
@@ -115,10 +98,6 @@ export const ROWS: Row[] = [
     family: 'fable-5',
     global: { input: 10, output: 50, cacheRead: 1, cacheWrite: 12.5 },
     regional: { input: 11, output: 55, cacheRead: 1.1, cacheWrite: 13.75 },
-  },
-  {
-    family: 'opus-4',
-    regional: { input: 15, output: 75, cacheRead: 1.5, cacheWrite: 18.75 },
   },
   {
     family: 'opus-5',
